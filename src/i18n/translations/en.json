@@ -1,0 +1,67 @@
+{
+  "app": {
+    "name": "BuildFlow",
+    "tagline": "Construction Estimate Management"
+  },
+  "ai": {
+    "describeJob": "Describe the job (English or Spanish)",
+    "placeholder": "Example: I need to quote a bathroom renovation. Remove old tiles, install new floor and wall tiles, replace toilet and sink, paint. Bathroom is 8x10 feet.",
+    "generateButton": "Generate Estimate from AI",
+    "generating": "Generating...",
+    "generatedFrom": "Generated from your notes",
+    "edit": "Edit",
+    "regenerate": "Regenerate",
+    "notesMinLength": "Please describe the job in more detail (at least 20 characters)",
+    "generateError": "Failed to generate estimate. Please try again."
+  },
+  "common": {
+    "or": "OR",
+    "save": "Save",
+    "cancel": "Cancel",
+    "send": "Send",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "loading": "Loading..."
+  },
+  "estimate": {
+    "new": "New Estimate",
+    "title": "Estimate",
+    "titleLabel": "Title",
+    "descriptionLabel": "Description",
+    "sendToClient": "Send to Client"
+  },
+  "client": {
+    "title": "Client Information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "project": {
+    "title": "Project Details",
+    "titleLabel": "Project Title",
+    "descriptionLabel": "Project Description"
+  },
+  "lineItems": {
+    "title": "Line Items",
+    "description": "Description",
+    "quantity": "Qty",
+    "unit": "Unit",
+    "unitPrice": "Price",
+    "total": "Total",
+    "addItem": "Add Line Item"
+  },
+  "totals": {
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total": "TOTAL"
+  },
+  "send": {
+    "title": "Send Estimate",
+    "to": "To",
+    "documentLanguage": "Document Language",
+    "english": "English",
+    "spanish": "Spanish",
+    "both": "Both (English + Spanish)"
+  }
+}

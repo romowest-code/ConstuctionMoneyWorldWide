@@ -1,0 +1,67 @@
+{
+  "app": {
+    "name": "BuildFlow",
+    "tagline": "Gestión de Presupuestos de Construcción"
+  },
+  "ai": {
+    "describeJob": "Describe el trabajo (Inglés o Español)",
+    "placeholder": "Ejemplo: Necesito cotizar una renovación de baño. Quitar azulejos viejos, instalar azulejos nuevos en piso y paredes, cambiar inodoro y lavabo, pintar. El baño es de 8x10 pies.",
+    "generateButton": "Generar Presupuesto con IA",
+    "generating": "Generando...",
+    "generatedFrom": "Generado de tus notas",
+    "edit": "Editar",
+    "regenerate": "Regenerar",
+    "notesMinLength": "Por favor describe el trabajo con más detalle (al menos 20 caracteres)",
+    "generateError": "Error al generar presupuesto. Intenta de nuevo."
+  },
+  "common": {
+    "or": "O",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "send": "Enviar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "add": "Agregar",
+    "loading": "Cargando..."
+  },
+  "estimate": {
+    "new": "Nuevo Presupuesto",
+    "title": "Presupuesto",
+    "titleLabel": "Título",
+    "descriptionLabel": "Descripción",
+    "sendToClient": "Enviar al Cliente"
+  },
+  "client": {
+    "title": "Información del Cliente",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "phone": "Teléfono"
+  },
+  "project": {
+    "title": "Detalles del Proyecto",
+    "titleLabel": "Título del Proyecto",
+    "descriptionLabel": "Descripción del Proyecto"
+  },
+  "lineItems": {
+    "title": "Artículos",
+    "description": "Descripción",
+    "quantity": "Cant",
+    "unit": "Unidad",
+    "unitPrice": "Precio",
+    "total": "Total",
+    "addItem": "Agregar Artículo"
+  },
+  "totals": {
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "total": "TOTAL"
+  },
+  "send": {
+    "title": "Enviar Presupuesto",
+    "to": "Para",
+    "documentLanguage": "Idioma del Documento",
+    "english": "Inglés",
+    "spanish": "Español",
+    "both": "Ambos (Inglés + Español)"
+  }
+}

@@ -1,0 +1,131 @@
+.lineItemsTable {
+  width: 100%;
+}
+
+.lineItemsTable table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.lineItemsTable th {
+  text-align: left;
+  padding: 12px 8px;
+  background: #f8fafc;
+  border-bottom: 2px solid #e2e8f0;
+  font-weight: 600;
+  color: #475569;
+}
+
+.lineItemsTable td {
+  padding: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.descriptionCol {
+  width: 40%;
+}
+
+.qtyCol {
+  width: 12%;
+}
+
+.unitCol {
+  width: 12%;
+}
+
+.priceCol {
+  width: 15%;
+}
+
+.totalCol {
+  width: 15%;
+}
+
+.actionsCol {
+  width: 6%;
+}
+
+.descriptionInput {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.descriptionInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.numberInput {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: right;
+  transition: border-color 0.2s;
+}
+
+.numberInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.unitInput {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.unitInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.totalCell {
+  text-align: right;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.deleteButton {
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.deleteButton:hover {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.addButton {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 1px dashed #cbd5e1;
+  background: transparent;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.addButton:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
