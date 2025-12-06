@@ -1,4 +1,4 @@
-import Anthropic from '@anthropic-ai/sdk';
+import OpenAI from 'openai';
 import { v4 as uuidv4 } from 'uuid';
 import type {
   AIGeneratedEstimate,
@@ -7,7 +7,9 @@ import type {
   LineItem
 } from '@/types/estimate';
 
-const anthropic = new Anthropic();
+const openai = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY,
+});
 
 // Default company rates for construction work
 const DEFAULT_RATES: CompanyRate[] = [
@@ -107,25 +109,27 @@ export async function generateEstimateFromNotes(
   // Get company-specific rates or defaults
   const rates = await getCompanyRates(companyId);
 
-  // Call Claude API
-  const response = await anthropic.messages.create({
-    model: 'claude-sonnet-4-20250514',
+  // Call OpenAI API
+  const response = await openai.chat.completions.create({
+    model: 'gpt-4o',
     max_tokens: 4096,
-    system: buildSystemPrompt(rates),
-    messages: [{ role: 'user', content: notes }]
+    messages: [
+      { role: 'system', content: buildSystemPrompt(rates) },
+      { role: 'user', content: notes }
+    ]
   });
 
   // Extract the text response
-  const textContent = response.content.find(c => c.type === 'text');
-  if (!textContent || textContent.type !== 'text') {
-    throw new Error('No text response from AI');
+  const messageContent = response.choices[0]?.message?.content;
+  if (!messageContent) {
+    throw new Error('No response from AI');
   }
 
   // Parse the JSON response
   let data: AIGeneratedEstimate;
   try {
     // Clean the response in case it has markdown code blocks
-    let jsonStr = textContent.text.trim();
+    let jsonStr = messageContent.trim();
     if (jsonStr.startsWith('```')) {
       jsonStr = jsonStr.replace(/^```(?:json)?\n?/, '').replace(/\n?```$/, '');
     }
