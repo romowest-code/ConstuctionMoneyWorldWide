@@ -1,0 +1,20 @@
+.price {
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.active {
+  color: #059669;
+}
+
+.inactive {
+  color: #d1d5db;
+}
+
+.sm {
+  font-size: 13px;
+}
+
+.md {
+  font-size: 15px;
+}
